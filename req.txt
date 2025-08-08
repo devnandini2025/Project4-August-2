@@ -1,0 +1,17 @@
+python version 3.8.5 and above
+
+pip install opencv-python==4.3.0.38
+pip install imutils==0.5.4
+pip install scipy==1.4.1
+
+
+pip install opencv-contrib-python==4.4.0.46
+pip install opencv-python-headless==4.4.0.46
+pip install yolov5-onnx-cv
+
+
+"IP webcam" its a mobile app download in your mobile
+ 
+
+
+https://sourceforge.net/projects/yolov5.mirror/
